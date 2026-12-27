@@ -1,0 +1,1 @@
+import{r as e}from"./utils-zSVNb0Z9.js";import{t}from"./TourPackageForm-C5NCxFRe.js";var n=e(),r=()=>(0,n.jsx)(t,{});export{r as component};

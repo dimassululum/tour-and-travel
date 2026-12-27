@@ -1,0 +1,1 @@
+var e=`/tour-and-travel/assets/hero-bromo-hiace-BiddeYfM.jpg`;export{e as t};

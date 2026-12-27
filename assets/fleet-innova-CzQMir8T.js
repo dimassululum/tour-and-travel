@@ -1,0 +1,1 @@
+var e=`/tour-and-travel/assets/fleet-hiace-DYuFTzO-.jpg`,t=`/tour-and-travel/assets/fleet-innova-BFfFsh6d.jpg`;export{e as n,t};
